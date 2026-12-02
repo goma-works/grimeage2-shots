@@ -1,0 +1,261 @@
+{
+ "file": "shots/shot-2026-12-02_23-10-38.png",
+ "imageSize": {
+  "width": 1762,
+  "height": 1218
+ },
+ "uploadOk": true,
+ "anchorsFound": [
+  "MONSTERS",
+  "RAID BOSSES"
+ ],
+ "panelRect": null,
+ "failReason": "no-sidebar-match",
+ "probeStack": {
+  "dpr": 2,
+  "viewport": [
+   881,
+   609
+  ],
+  "point": [
+   132,
+   305
+  ],
+  "canvasCount": 1,
+  "elements": [
+   {
+    "tag": "CANVAS",
+    "id": "",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-canvas__gl",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-canvas",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-map__viewport",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-map",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "map-layer",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "MAIN",
+    "id": "",
+    "class": "game-main",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3778 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "game-container",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(61, 50, 66)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3778 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "app",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3778 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "BODY",
+    "id": "",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3778 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "HTML",
+    "id": "",
+    "class": "skin-immersive",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(61, 50, 66)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3778 / 3796 ",
+    "hasAnchor": true
+   }
+  ]
+ },
+ "method": null,
+ "isTopFrame": true,
+ "iframeCount": 0,
+ "verifiedOpacity": null,
+ "extVersion": "1.2.5",
+ "winCheck": {
+  "shotTabWinId": 1623929043,
+  "want": {
+   "width": 1280,
+   "height": 800
+  },
+  "before": {
+   "state": "normal",
+   "width": 1280,
+   "height": 800
+  },
+  "reapplied": false,
+  "after": null
+ },
+ "captureMethod": {
+  "via": "captureVisibleTab",
+  "ok": true,
+  "ms": 3415
+ }
+}
