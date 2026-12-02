@@ -1,0 +1,413 @@
+{
+ "file": "shots/shot-2026-12-03_00-22-21.png",
+ "imageSize": {
+  "width": 1762,
+  "height": 1218
+ },
+ "uploadOk": true,
+ "anchorsFound": [
+  "MONSTERS",
+  "RAID BOSSES"
+ ],
+ "panelRect": null,
+ "failReason": "no-sidebar-match",
+ "probeStack": {
+  "dpr": 2,
+  "viewport": [
+   881,
+   609
+  ],
+  "point": [
+   132,
+   305
+  ],
+  "canvasCount": 1,
+  "elements": [
+   {
+    "tag": "BUTTON",
+    "id": "",
+    "class": "show-on-map-btn",
+    "rect": [
+     67,
+     303,
+     69,
+     18
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(26, 26, 46)",
+    "innerText": "Show on map",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "quest-actions",
+    "rect": [
+     22,
+     303,
+     171,
+     18
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Track Show on map",
+    "hasAnchor": false
+   },
+   {
+    "tag": "LI",
+    "id": "",
+    "class": "tracked-item",
+    "rect": [
+     15,
+     234,
+     183,
+     91
+    ],
+    "position": "static",
+    "display": "list-item",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#2 [PARTY] The Stonebound Guardian Slay ",
+    "hasAnchor": false
+   },
+   {
+    "tag": "UL",
+    "id": "",
+    "class": "tracked-list",
+    "rect": [
+     15,
+     165,
+     183,
+     159
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#1 The Ant Problem Slay 1000 Ants in Ant",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "panel-body",
+    "rect": [
+     10,
+     162,
+     199,
+     143
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#1 The Ant Problem Slay 1000 Ants in Ant",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "tracked-quests-panel",
+    "rect": [
+     9,
+     139,
+     200,
+     167
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Tracked Quests #1 The Ant Problem Slay 1",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "hud-widget__body",
+    "rect": [
+     9,
+     139,
+     200,
+     167
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Tracked Quests #1 The Ant Problem Slay 1",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "hud-widget",
+    "rect": [
+     8,
+     139,
+     202,
+     168
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "2",
+    "backgroundColor": "rgba(18, 18, 34, 0.82)",
+    "innerText": "Tracked Quests #1 The Ant Problem Slay 1",
+    "hasAnchor": false
+   },
+   {
+    "tag": "CANVAS",
+    "id": "",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-canvas__gl",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-canvas",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-map__viewport",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "zone-map",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "map-layer",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "MAIN",
+    "id": "",
+    "class": "game-main",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3638 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "game-container",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "relative",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(61, 50, 66)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3638 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "app",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3638 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "BODY",
+    "id": "",
+    "class": "",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3638 / 3796 ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "HTML",
+    "id": "",
+    "class": "skin-immersive",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(61, 50, 66)",
+    "innerText": "muse Lv.52 3164 / 3164 100% 3638 / 3796 ",
+    "hasAnchor": true
+   }
+  ]
+ },
+ "method": null,
+ "isTopFrame": true,
+ "iframeCount": 0,
+ "verifiedOpacity": null,
+ "extVersion": "1.2.5",
+ "winCheck": {
+  "shotTabWinId": 1623929254,
+  "want": {
+   "width": 1280,
+   "height": 800
+  },
+  "before": {
+   "state": "normal",
+   "width": 1280,
+   "height": 800
+  },
+  "reapplied": false,
+  "after": null
+ },
+ "captureMethod": {
+  "via": "captureVisibleTab",
+  "ok": true,
+  "ms": 3726
+ }
+}
