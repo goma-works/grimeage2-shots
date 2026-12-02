@@ -1,0 +1,438 @@
+{
+ "file": "shots/shot-2026-12-02_23-37-12.png",
+ "imageSize": {
+  "width": 1762,
+  "height": 1218
+ },
+ "uploadOk": true,
+ "anchorsFound": [
+  "RAID BOSSES",
+  "FORTRESS",
+  "CASTLE",
+  "MONSTERS"
+ ],
+ "panelRect": {
+  "left": 0,
+  "width": 300,
+  "height": 609
+ },
+ "failReason": null,
+ "probeStack": {
+  "dpr": 2,
+  "viewport": [
+   881,
+   609
+  ],
+  "point": [
+   132,
+   305
+  ],
+  "canvasCount": 1,
+  "elements": [
+   {
+    "tag": "SMALL",
+    "id": "",
+    "class": "",
+    "rect": [
+     34,
+     297,
+     163,
+     13
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Ruins of Agony Mountain Spring",
+    "hasAnchor": false
+   },
+   {
+    "tag": "SPAN",
+    "id": "",
+    "class": "mwt-row__nm",
+    "rect": [
+     34,
+     281,
+     163,
+     28
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "[28]Vethrak the Anguished Ruins of Agony",
+    "hasAnchor": false
+   },
+   {
+    "tag": "BUTTON",
+    "id": "",
+    "class": "mwt-row__body",
+    "rect": [
+     34,
+     279,
+     243,
+     32
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "[28]Vethrak the Anguished Ruins of Agony",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "mwt-row",
+    "rect": [
+     34,
+     279,
+     243,
+     32
+    ],
+    "position": "relative",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "[28]Vethrak the Anguished Ruins of Agony",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "mwt-body",
+    "rect": [
+     16,
+     -331,
+     261,
+     674
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "[70]Gorath the Mountainbreaker Wargoth M",
+    "hasAnchor": false
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "class": "mwt-sec",
+    "rect": [
+     16,
+     -364,
+     261,
+     707
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "RAID BOSSES ▼ Near my level 12 [70]Gorat",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "mwt",
+    "rect": [
+     16,
+     -624,
+     261,
+     1217
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "WATCHING [55]Ant Queen ALIVE [45]Krag'or",
+    "hasAnchor": true
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "pwm-panel__body selectable",
+    "rect": [
+     0,
+     0,
+     299,
+     609
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Here World WATCHING [55]Ant Queen ALIVE ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "class": "pwm-panel pwm-panel--land",
+    "rect": [
+     0,
+     0,
+     300,
+     609
+    ],
+    "position": "absolute",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "3",
+    "backgroundColor": "rgb(61, 50, 66)",
+    "innerText": "Here World WATCHING [55]Ant Queen ALIVE ",
+    "hasAnchor": true
+   },
+   {
+    "tag": "image",
+    "id": "",
+    "class": "pms-tile",
+    "rect": [
+     -535,
+     -223,
+     861,
+     861
+    ],
+    "position": "static",
+    "display": "inline",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "svg",
+    "id": "",
+    "class": "pwm-svg",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "pwm-surface",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "absolute",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "48 55 Pirate Camp Lv 51–52 Pirate Island",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "phone-world-map phone-world-map--land phone-world-map--deskt",
+    "rect": [
+     0,
+     0,
+     881,
+     609
+    ],
+    "position": "fixed",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "2000",
+    "backgroundColor": "rgb(11, 22, 34)",
+    "innerText": "48 55 Pirate Camp Lv 51–52 Pirate Island",
+    "hasAnchor": true
+   },
+   {
+    "tag": "BUTTON",
+    "id": "",
+    "class": "show-on-map-btn",
+    "rect": [
+     67,
+     303,
+     69,
+     18
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgb(26, 26, 46)",
+    "innerText": "Show on map",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "quest-actions",
+    "rect": [
+     22,
+     303,
+     171,
+     18
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Track Show on map",
+    "hasAnchor": false
+   },
+   {
+    "tag": "LI",
+    "id": "",
+    "class": "tracked-item",
+    "rect": [
+     15,
+     234,
+     183,
+     91
+    ],
+    "position": "static",
+    "display": "list-item",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#2 [PARTY] The Stonebound Guardian Slay ",
+    "hasAnchor": false
+   },
+   {
+    "tag": "UL",
+    "id": "",
+    "class": "tracked-list",
+    "rect": [
+     15,
+     165,
+     183,
+     159
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#1 The Ant Problem Slay 1000 Ants in Ant",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "panel-body",
+    "rect": [
+     10,
+     162,
+     199,
+     143
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "#1 The Ant Problem Slay 1000 Ants in Ant",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "tracked-quests-panel",
+    "rect": [
+     9,
+     139,
+     200,
+     167
+    ],
+    "position": "static",
+    "display": "flex",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Tracked Quests #1 The Ant Problem Slay 1",
+    "hasAnchor": false
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "class": "hud-widget__body",
+    "rect": [
+     9,
+     139,
+     200,
+     167
+    ],
+    "position": "static",
+    "display": "block",
+    "visibility": "visible",
+    "opacity": "1",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "innerText": "Tracked Quests #1 The Ant Problem Slay 1",
+    "hasAnchor": false
+   }
+  ]
+ },
+ "method": "stack",
+ "isTopFrame": true,
+ "iframeCount": 0,
+ "verifiedOpacity": "0",
+ "extVersion": "1.2.5",
+ "winCheck": {
+  "shotTabWinId": 1623929254,
+  "want": {
+   "width": 1280,
+   "height": 800
+  },
+  "before": {
+   "state": "normal",
+   "width": 1280,
+   "height": 800
+  },
+  "reapplied": false,
+  "after": null
+ },
+ "captureMethod": {
+  "via": "captureVisibleTab",
+  "ok": true,
+  "ms": 4561
+ }
+}
