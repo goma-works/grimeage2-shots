@@ -1,0 +1,22 @@
+{
+ "file": "shots/shot-2026-12-14_20-14-15.png",
+ "imageSize": {
+  "width": 1920,
+  "height": 953
+ },
+ "uploadOk": true,
+ "anchorsFound": [],
+ "panelRect": null,
+ "failReason": null,
+ "probeStack": null,
+ "method": null,
+ "isTopFrame": null,
+ "iframeCount": null,
+ "verifiedOpacity": null,
+ "extVersion": "1.2.6",
+ "captureMethod": {
+  "via": "captureVisibleTab",
+  "ok": true,
+  "ms": 786
+ }
+}
